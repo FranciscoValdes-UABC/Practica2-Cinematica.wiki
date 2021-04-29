@@ -28,3 +28,14 @@ distancia a la que se encuentra el objetivo y pueda escoger una velocidad inicia
 En un principio se declararon tres variables para la posición, velocidad y aceleración. Debido a que en Unity la posición utiliza el tipo de variable Vector2, se crearon de esta tipo. Con sus respectivos valores iniciales.
 
 ![](https://github.com/FranciscoValdes-UABC/Practica2-Cinematica/blob/4ad3ccb4f9093055ad60a5546ecf3fec20b5d229/Fotos/1.png)
+
+Para el cambio de posición se implementó un if que detecta el momento en el que el jugador realiza un clic, esto para comenzar el lazamiento de la posta.
+Posteriormente se aplicó la formula de velocidad para y, debido a que en x es constante.
+Con time = time + Time.deltaTime se obtiene el valor del tiempo transcurrido desde que se dio el clic, esto nos permite aplicar las formulas para la posición en las dos coordenadas.
+Para finalizar se le asigna el vector de posición P al transform.position del objeto, que es su ubicación real dentro del juego.
+
+![](https://github.com/FranciscoValdes-UABC/Practica2-Cinematica/blob/4ad3ccb4f9093055ad60a5546ecf3fec20b5d229/Fotos/2.png)
+
+A continuación se deja un video explicativo del funcionamiento de la práctica.
+
+[Video](https://github.com/FranciscoValdes-UABC/Practica2-Cinematica/blob/4ad3ccb4f9093055ad60a5546ecf3fec20b5d229/Fotos/2021-04-28%2018-45-10.mp4)
