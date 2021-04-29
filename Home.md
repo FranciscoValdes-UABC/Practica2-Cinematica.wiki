@@ -4,4 +4,4 @@
 para el problema de la figura 2.1.
 
 Para lograr encontrar las ecuaciones tanto de p(t), v(t) y a(t) se comenzó desde la premisa de a = dv/at y se partió con la integral de la siguiente manera
-![](Fotos/20210428_190521.jpg)
+![](https://github.com/FranciscoValdes-UABC/Practica2-Cinematica/blob/c02c597bf26228a92c37bf22e13b5b5dde5cd99a/Fotos/20210428_190521.jpg)
